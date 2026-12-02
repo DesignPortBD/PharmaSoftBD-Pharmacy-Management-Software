@@ -347,9 +347,12 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 | | |
 |---|---|
 | 💬 **WhatsApp / Phone** | [**+880 1756-443969**](https://wa.me/8801756443969) |
-| ✉ **Email** | [softhubd@gmail.com](mailto:softhubd@gmail.com) |
+| ✉ **Email** | [softhubd.info@gmail.com](mailto:softhubd.info@gmail.com) |
 | 🌐 **Website and guide** | [pharmacy.softhubd.com](https://pharmacy.softhubd.com/) · [User guide](https://pharmacy.softhubd.com/guide) · [Brochure](https://pharmacy.softhubd.com/proposal.html) |
 | 🧑‍💻 **Developed by** | Sudiptta Apu · SoftHubD |
+| **Facebook** | [facebook.com/Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) |
+| **LinkedIn** | [linkedin.com/in/designportbd](https://www.linkedin.com/in/designportbd/) |
+| **YouTube** | [youtube.com/@softhubd](https://www.youtube.com/@softhubd/shorts) |
 
 *A live demo link will be added here soon. · লাইভ ডেমো লিংক শীঘ্রই যোগ হবে।*
 
@@ -406,7 +409,9 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 ### যোগাযোগ
 
-💬 WhatsApp / ফোন: **০১৭৫৬৪৪৩৯৬৯** · ✉ ইমেইল: **softhubd@gmail.com** · 🌐 [pharmacy.softhubd.com](https://pharmacy.softhubd.com/)
+💬 WhatsApp / ফোন: **০১৭৫৬৪৪৩৯৬৯** · ✉ ইমেইল: **softhubd.info@gmail.com** · 🌐 [pharmacy.softhubd.com](https://pharmacy.softhubd.com/)
+
+Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [designportbd](https://www.linkedin.com/in/designportbd/) · YouTube: [@softhubd](https://www.youtube.com/@softhubd/shorts)
 
 ---
 
