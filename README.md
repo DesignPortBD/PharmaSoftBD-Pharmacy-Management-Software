@@ -398,6 +398,7 @@ PharmaSoftBD
 |---|---|---|---|
 | **Full** | [`PharmaSoftBD-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
 | **Client** | [`PharmaSoftBD-Client-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
+| **Android** | [`PharmaSoftBD.apk`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD.apk) | ~1 MB | Phones and tablets: the full app, full screen, same as the website (open the file and allow install from this source) |
 
 All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases) page.
 
