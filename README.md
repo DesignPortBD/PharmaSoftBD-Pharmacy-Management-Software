@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="docs/screenshots/dashboard.png" alt="PharmaSoftBD pharmacy management software dashboard" width="900">
+<img src="docs/images/pharmacy-management-software-dashboard-dark.webp" alt="PharmaSoftBD pharmacy management software dashboard" width="900">
 
-# PharmaSoftBD
+# Pharmacy Management Software by PharmaSoftBD
 
-### Pharmacy Management Software & POS for Bangladesh<br>ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার ও POS
+### Pharmacy POS · Medicine Inventory · Expiry Tracking · Accounts · Hospital Pharmacy<br>ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার ও POS (বাংলাদেশ)
 
 **Sell faster. Never sell an expired medicine. Know your real profit every day.**<br>
 **দ্রুত বিক্রি করুন। মেয়াদোত্তীর্ণ ওষুধ বিক্রি বন্ধ করুন। প্রতিদিনের আসল লাভ জানুন।**
 
-[**⬇ Download for Windows**](https://github.com/DesignPortBD/PharmaSoftBD-Pharmacy-Management-Software/releases/latest) ·
+[**⬇ Download for Windows**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) ·
 [**📖 User guide (English + বাংলা)**](https://pharmacy.softhubd.com/guide) ·
 [**📄 Brochure**](https://pharmacy.softhubd.com/proposal.html) ·
 [**💬 WhatsApp**](https://wa.me/8801756443969)
@@ -17,6 +17,12 @@
 `English` · `বাংলা` · `Retail pharmacy` · `Hospital pharmacy` · `Works offline` · `72,498 medicines built in`
 
 </div>
+
+> **Looking for pharmacy management software on GitHub?** This is **PharmaSoftBD**, a complete **pharmacy management system**: pharmacy POS, medicine inventory, batch and expiry tracking, purchasing, customer dues, accounts, profit and loss, and reports, in one program for medicine shops, drug stores and hospital pharmacies. Download the Windows installers from [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest). It is commercial software: the installers are here, the source code is private, and a licence is needed to use it in a shop. [**WhatsApp us for the price and a live demo.**](https://wa.me/8801756443969)
+
+**More from PharmaSoftBD on GitHub:**
+[Pharmacy POS Software Bangladesh](https://github.com/DesignPortBD/Pharmacy-POS-Software-Bangladesh) (billing, receipt, barcode) ·
+[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/Medicine-Inventory-Expiry-Management-Software) (stock, expiry, purchasing)
 
 ---
 
@@ -32,7 +38,8 @@
 8. [Hospital pharmacy](#hospital-pharmacy)
 9. [Accounts and total balance](#accounts-and-total-balance)
 10. [Works on phone, tablet and PC](#works-on-phone-tablet-and-pc)
-11. [Product map: every menu and page](#product-map-every-menu-and-page)
+11. [Dark and light screenshots](#screenshots-dark-and-light-theme--ডার্ক-ও-লাইট-থিম)
+12. [Product map: every menu and page](#product-map-every-menu-and-page)
 12. [Security and backup](#security-and-backup)
 13. [Download and install](#download-and-install)
 14. [Contact](#contact--যোগাযোগ)
@@ -48,6 +55,26 @@
 One screen to sell at the counter, one to buy from suppliers, one to see stock and expiry, and one to see the real profit of the business. No spreadsheets, no paper registers, no end-of-month surprises.
 
 > This repository is the **public home of the product**: what it does, what it looks like, and the Windows installers. The source code is private.
+
+### Who it is for
+
+- **Medicine shops and retail pharmacies:** a fast pharmacy POS with barcode, 80 mm receipt and customer dues.
+- **Hospital and clinic pharmacies:** OPD and IPD patients, ward indents, bills charged to the patient.
+- **Drug stores and wholesalers:** supplier purchases (GRN), bonus units, supplier dues and payments.
+- **Pharmacy chains:** several branches and devices under one account, stock transfers and one total balance.
+
+### How to choose pharmacy management software (a checklist)
+
+A good pharmacy management system should do all of this. PharmaSoftBD does:
+
+- [x] **POS and billing** that is quick at the counter, with returns, voids and a reprint
+- [x] **Medicine inventory** by batch, with low-stock and reorder help
+- [x] **Expiry tracking** that stops an expired medicine from being sold
+- [x] **Purchasing** with supplier dues, returns and bonus units
+- [x] **Accounts**: profit and loss, wallets, expenses, cash shift, total balance
+- [x] **Staff roles** and an approval PIN, with an audit log of every change
+- [x] **Offline mode** and a **backup** you can restore
+- [x] **Your language** (English and Bangla) and your currency (৳ taka)
 
 ## Why pharmacy owners choose it
 
@@ -71,14 +98,14 @@ One screen to sell at the counter, one to buy from suppliers, one to see stock a
 Today's sales, profit, customer dues, supplier payable, low stock and expiry warnings, a sales trend, top sellers, and your total balance, all on the first page. · আজকের বিক্রি, লাভ, কাস্টমারের বাকি, কম স্টক ও মেয়াদের সতর্কতা এক পাতায়।
 
 <p align="center">
-  <img src="docs/screenshots/dashboard.png" alt="Pharmacy dashboard: sales, profit, dues, expiry warnings, total balance" width="900"><br>
+  <img src="docs/images/pharmacy-management-software-dashboard-dark.webp" alt="Pharmacy dashboard: sales, profit, dues, expiry warnings, total balance" width="900"><br>
   <sub>Dashboard (dark theme) · ড্যাশবোর্ড</sub>
 </p>
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/dashboard-bangla.png" alt="Pharmacy software dashboard in Bangla"><br><sub>Full Bangla interface · সম্পূর্ণ বাংলা ইন্টারফেস</sub></td>
-<td width="50%"><img src="docs/screenshots/dashboard-light.png" alt="Pharmacy software dashboard in light theme"><br><sub>Light theme for bright shops · হালকা থিম</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-software-bangla-dashboard-dark.webp" alt="Pharmacy software dashboard in Bangla"><br><sub>Full Bangla interface · সম্পূর্ণ বাংলা ইন্টারফেস</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-management-software-dashboard-light.webp" alt="Pharmacy software dashboard in light theme"><br><sub>Light theme for bright shops · হালকা থিম</sub></td>
 </tr>
 </table>
 
@@ -89,20 +116,20 @@ Today's sales, profit, customer dues, supplier payable, low stock and expiry war
 Sell in seconds. Search, add, choose the payment (cash, bKash, bank, split, or pay later for dues), complete the sale, print.
 
 <p align="center">
-  <img src="docs/screenshots/pos-cart.png" alt="Pharmacy POS with a cart" width="900"><br>
+  <img src="docs/images/pharmacy-pos-software-billing-cart-dark.webp" alt="Pharmacy POS with a cart" width="900"><br>
   <sub>POS counter with a live cart · পিওএস কাউন্টার</sub>
 </p>
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/pos-payment.png" alt="POS payment window: cash, split payment, pay later"><br><sub>Payment: cash, split payment, pay later (due) · পেমেন্ট</sub></td>
-<td width="50%"><img src="docs/screenshots/pos-dose-builder.png" alt="Dose builder for medicine instructions in Bangla and English"><br><sub>Dose builder: print the dose in Bangla or English · ডোজ বিল্ডার</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-pos-software-payment-split-pay-later-dark.webp" alt="POS payment window: cash, split payment, pay later"><br><sub>Payment: cash, split payment, pay later (due) · পেমেন্ট</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-pos-dose-builder-bangla-english-dark.webp" alt="Dose builder for medicine instructions in Bangla and English"><br><sub>Dose builder: print the dose in Bangla or English · ডোজ বিল্ডার</sub></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="340" valign="top"><img src="docs/screenshots/pos-receipt-80mm.png" alt="80 mm POS receipt with barcode, drug licence and Bangla thank-you note" width="320"></td>
+<td width="340" valign="top"><img src="docs/images/pharmacy-pos-80mm-thermal-receipt-barcode.webp" alt="80 mm POS receipt with barcode, drug licence and Bangla thank-you note" width="320"></td>
 <td valign="top">
 
 ### Receipt that looks professional
@@ -121,8 +148,8 @@ Sell in seconds. Search, add, choose the payment (cash, bKash, bank, split, or p
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/bills.png" alt="All bills list with search by invoice, name or phone"><br><sub>Bills: search by invoice, name or phone · বিল তালিকা</sub></td>
-<td width="50%"><img src="docs/screenshots/bill-details.png" alt="Bill details with reprint, return and void"><br><sub>Reprint, return or void (with approval PIN) · রিপ্রিন্ট, রিটার্ন, বাতিল</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-bills-invoice-list-dark.webp" alt="All bills list with search by invoice, name or phone"><br><sub>Bills: search by invoice, name or phone · বিল তালিকা</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-bill-reprint-return-void-dark.webp" alt="Bill details with reprint, return and void"><br><sub>Reprint, return or void (with approval PIN) · রিপ্রিন্ট, রিটার্ন, বাতিল</sub></td>
 </tr>
 </table>
 
@@ -134,16 +161,16 @@ Know exactly what you have, what is about to expire, and what to buy next.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/products.png" alt="My products list with MRP, cost, stock and next expiry"><br><sub>My products: price, cost, stock, next expiry, rack · আমার পণ্য</sub></td>
-<td width="50%"><img src="docs/screenshots/stock-batches.png" alt="Stock by batch with expiry badges and total stock value"><br><sub>Stock by batch with expiry colours and stock value · স্টক</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-products-price-stock-expiry-dark.webp" alt="My products list with MRP, cost, stock and next expiry"><br><sub>My products: price, cost, stock, next expiry, rack · আমার পণ্য</sub></td>
+<td width="50%"><img src="docs/images/medicine-inventory-batch-stock-dark.webp" alt="Stock by batch with expiry badges and total stock value"><br><sub>Stock by batch with expiry colours and stock value · স্টক</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/stock-expiry.png" alt="Expired and expiring medicines with return to supplier and write-off"><br><sub>Expiry: return to supplier or write off · মেয়াদ</sub></td>
-<td width="50%"><img src="docs/screenshots/medicine-catalog.png" alt="Searchable catalog of 72,498 medicines"><br><sub>Built-in catalog of 72,498 medicines and supplies · ওষুধের তালিকা</sub></td>
+<td width="50%"><img src="docs/images/medicine-expiry-tracking-software-dark.webp" alt="Expired and expiring medicines with return to supplier and write-off"><br><sub>Expiry: return to supplier or write off · মেয়াদ</sub></td>
+<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-dark.webp" alt="Searchable catalog of 72,498 medicines"><br><sub>Built-in catalog of 72,498 medicines and supplies · ওষুধের তালিকা</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/purchase-list.png" alt="Purchases received from suppliers with due amounts"><br><sub>Purchases and supplier dues · ক্রয় ও কোম্পানির বাকি</sub></td>
-<td width="50%"><img src="docs/screenshots/purchase-new.png" alt="New purchase entry with catalog search and packet scan"><br><sub>New purchase entry: catalog search, scan packet, scan memo · নতুন ক্রয়</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-purchase-supplier-dues-dark.webp" alt="Purchases received from suppliers with due amounts"><br><sub>Purchases and supplier dues · ক্রয় ও কোম্পানির বাকি</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-purchase-grn-entry-dark.webp" alt="New purchase entry with catalog search and packet scan"><br><sub>New purchase entry: catalog search, scan packet, scan memo · নতুন ক্রয়</sub></td>
 </tr>
 </table>
 
@@ -156,7 +183,7 @@ Know exactly what you have, what is about to expire, and what to buy next.
 Add stock without typing. Point the camera at a packet, a strip, a box or the supplier's paper memo.
 
 <p align="center">
-  <img src="docs/screenshots/scan-to-add-stock.png" alt="Scan to add stock: camera reads medicine name, batch and expiry" width="620">
+  <img src="docs/images/pharmacy-camera-scan-medicine-packet-dark.webp" alt="Scan to add stock: camera reads medicine name, batch and expiry" width="620">
 </p>
 
 - Reads **name, strength, company, batch number, expiry date and printed price**
@@ -171,11 +198,11 @@ Add stock without typing. Point the camera at a packet, a strip, a box or the su
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/customers.png" alt="Customer list with phone, loyalty points and dues"><br><sub>Customers, dues and loyalty points · কাস্টমার</sub></td>
-<td width="50%"><img src="docs/screenshots/prescriptions.png" alt="Doctor prescriptions list"><br><sub>Prescriptions and refill reminders · প্রেসক্রিপশন</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-customers-dues-loyalty-dark.webp" alt="Customer list with phone, loyalty points and dues"><br><sub>Customers, dues and loyalty points · কাস্টমার</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-prescriptions-refill-reminder-dark.webp" alt="Doctor prescriptions list"><br><sub>Prescriptions and refill reminders · প্রেসক্রিপশন</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/screenshots/registers.png" alt="Antibiotic dispensing register with pharmacist sign"><br><sub>Antibiotic and controlled-drug registers with pharmacist sign, and a fridge temperature log · রেজিস্টার</sub></td>
+<td colspan="2"><img src="docs/images/pharmacy-antibiotic-controlled-drug-register-dark.webp" alt="Antibiotic dispensing register with pharmacist sign"><br><sub>Antibiotic and controlled-drug registers with pharmacist sign, and a fridge temperature log · রেজিস্টার</sub></td>
 </tr>
 </table>
 
@@ -186,7 +213,7 @@ Add stock without typing. Point the camera at a packet, a strip, a box or the su
 For pharmacies inside hospitals and clinics: OPD and IPD patients, admitted patient list, bills charged to the patient, ward indents issued from the pharmacy, and an owner dashboard by ward.
 
 <p align="center">
-  <img src="docs/screenshots/hospital.png" alt="Hospital pharmacy dashboard with admitted patients and ward summary" width="900">
+  <img src="docs/images/hospital-pharmacy-software-dashboard-dark.webp" alt="Hospital pharmacy dashboard with admitted patients and ward summary" width="900">
 </p>
 
 ---
@@ -197,19 +224,19 @@ The part owners love. Every taka in and out, in one place, for **a day, week, mo
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/accounts-total-balance.png" alt="Total balance: sales, gross profit, net profit, money in and out"><br><sub><b>Total balance</b>: sales, profit, money in and out, dues · মোট ব্যালেন্স</sub></td>
-<td width="50%"><img src="docs/screenshots/accounts-profit-loss.png" alt="Profit and loss statement"><br><sub><b>Profit & loss</b>: revenue, cost of goods, net profit, margin · লাভ-ক্ষতি</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-accounts-total-balance-dark.webp" alt="Total balance: sales, gross profit, net profit, money in and out"><br><sub><b>Total balance</b>: sales, profit, money in and out, dues · মোট ব্যালেন্স</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-profit-and-loss-statement-dark.webp" alt="Profit and loss statement"><br><sub><b>Profit & loss</b>: revenue, cost of goods, net profit, margin · লাভ-ক্ষতি</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/accounts-wallets.png" alt="Cash, bKash and bank wallets with owner capital"><br><sub><b>Wallets and capital</b>: cash, bKash, bank · ওয়ালেট ও মূলধন</sub></td>
-<td width="50%"><img src="docs/screenshots/accounts-expenses.png" alt="Expenses: rent, salary, electricity, transport"><br><sub><b>Expenses</b> with category and wallet · খরচ</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-wallets-cash-bkash-bank-dark.webp" alt="Cash, bKash and bank wallets with owner capital"><br><sub><b>Wallets and capital</b>: cash, bKash, bank · ওয়ালেট ও মূলধন</sub></td>
+<td width="50%"><img src="docs/images/pharmacy-expenses-management-dark.webp" alt="Expenses: rent, salary, electricity, transport"><br><sub><b>Expenses</b> with category and wallet · খরচ</sub></td>
 </tr>
 </table>
 
 Also: **cash shift** (open and close the drawer, expected vs counted cash), **month lock** (nobody can change a closed month), and **28 reports** (sales, purchase, stock, profit and more) that export to CSV and print.
 
 <p align="center">
-  <img src="docs/screenshots/reports.png" alt="Reports: daily sales with CSV export and print" width="900">
+  <img src="docs/images/pharmacy-reports-csv-export-dark.webp" alt="Reports: daily sales with CSV export and print" width="900">
 </p>
 
 ---
@@ -220,11 +247,56 @@ Every screen fits from a small phone (320 px) to a wide desktop. Install it as a
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="docs/screenshots/dashboard-mobile.png" alt="Pharmacy dashboard on a phone" width="200"><br><sub>Dashboard</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/pos-mobile.png" alt="Pharmacy POS on a phone" width="200"><br><sub>POS</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/stock-mobile.png" alt="Pharmacy stock on a phone" width="200"><br><sub>Stock</sub></td>
-<td align="center" width="25%"><img src="docs/screenshots/accounts-mobile.png" alt="Pharmacy accounts on a phone" width="200"><br><sub>Accounts</sub></td>
+<td align="center" width="25%"><img src="docs/images/pharmacy-software-mobile-dashboard-dark.webp" alt="Pharmacy dashboard on a phone" width="200"><br><sub>Dashboard</sub></td>
+<td align="center" width="25%"><img src="docs/images/pharmacy-pos-software-mobile-dark.webp" alt="Pharmacy POS on a phone" width="200"><br><sub>POS</sub></td>
+<td align="center" width="25%"><img src="docs/images/medicine-inventory-mobile-dark.webp" alt="Pharmacy stock on a phone" width="200"><br><sub>Stock</sub></td>
+<td align="center" width="25%"><img src="docs/images/pharmacy-accounts-mobile-dark.webp" alt="Pharmacy accounts on a phone" width="200"><br><sub>Accounts</sub></td>
 </tr>
+</table>
+
+---
+
+## Screenshots: dark and light theme · ডার্ক ও লাইট থিম
+
+PharmaSoftBD has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://designportbd.github.io/Pharmacy-Management-Software-by-PharmaSoftBD/screenshots.html).
+
+<table>
+<tr><th align="center">Dark theme · ডার্ক</th><th align="center">Light theme · লাইট</th></tr>
+<tr>
+<td width="50%"><img src="docs/images/pharmacy-management-software-dashboard-dark.webp" alt="Pharmacy management software dashboard in dark theme: today sales, profit, customer dues, low stock, expiry warnings and total balance"></td>
+<td width="50%"><img src="docs/images/pharmacy-management-software-dashboard-light.webp" alt="Pharmacy management software dashboard in light theme: sales, profit, dues, low stock and expiry warnings"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>Dashboard · ড্যাশবোর্ড</sub></td></tr>
+<tr>
+<td width="50%"><img src="docs/images/pharmacy-pos-software-medicine-search-dark.webp" alt="Pharmacy POS medicine search by brand, generic name or barcode with stock and price, dark theme"></td>
+<td width="50%"><img src="docs/images/pharmacy-pos-software-medicine-search-light.webp" alt="Pharmacy POS medicine search by brand, generic name or barcode with stock and price, light theme"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>POS · পিওএস</sub></td></tr>
+<tr>
+<td width="50%"><img src="docs/images/medicine-inventory-batch-stock-dark.webp" alt="Medicine inventory software stock by batch with expiry colours and stock value at cost and MRP, dark theme"></td>
+<td width="50%"><img src="docs/images/medicine-inventory-batch-stock-light.webp" alt="Medicine inventory software stock by batch with expiry colours and stock value at cost and MRP, light theme"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>Stock by batch · স্টক</sub></td></tr>
+<tr>
+<td width="50%"><img src="docs/images/pharmacy-products-price-stock-expiry-dark.webp" alt="Pharmacy products list with MRP, cost, stock, next expiry and rack location, dark theme"></td>
+<td width="50%"><img src="docs/images/pharmacy-products-price-stock-expiry-light.webp" alt="Pharmacy products list with MRP, cost, stock, next expiry and rack location, light theme"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>My products · আমার পণ্য</sub></td></tr>
+<tr>
+<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-dark.webp" alt="Searchable medicine catalog of 72,498 medicines and supplies for pharmacies in Bangladesh, dark theme"></td>
+<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-light.webp" alt="Searchable medicine catalog of 72,498 medicines and supplies for pharmacies in Bangladesh, light theme"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>Medicine catalog · ওষুধের তালিকা</sub></td></tr>
+<tr>
+<td width="50%"><img src="docs/images/pharmacy-customers-dues-loyalty-dark.webp" alt="Pharmacy customer list with phone, loyalty points and dues, dark theme"></td>
+<td width="50%"><img src="docs/images/pharmacy-customers-dues-loyalty-light.webp" alt="Pharmacy customer list with phone, loyalty points and dues, light theme"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>Customers · কাস্টমার</sub></td></tr>
+<tr>
+<td width="50%"><img src="docs/images/pharmacy-reports-csv-export-dark.webp" alt="Pharmacy reports such as daily sales with CSV export and print, dark theme"></td>
+<td width="50%"><img src="docs/images/pharmacy-reports-csv-export-light.webp" alt="Pharmacy reports such as daily sales with CSV export and print, light theme"></td>
+</tr>
+<tr><td colspan="2" align="center"><sub>Reports · রিপোর্ট</sub></td></tr>
 </table>
 
 ---
@@ -324,10 +396,10 @@ PharmaSoftBD
 
 | Edition | File | Size | Use it when |
 |---|---|---|---|
-| **Full** | [`PharmaSoftBD-Setup.exe`](https://github.com/DesignPortBD/PharmaSoftBD-Pharmacy-Management-Software/releases/latest/download/PharmaSoftBD-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
-| **Client** | [`PharmaSoftBD-Client-Setup.exe`](https://github.com/DesignPortBD/PharmaSoftBD-Pharmacy-Management-Software/releases/latest/download/PharmaSoftBD-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
+| **Full** | [`PharmaSoftBD-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
+| **Client** | [`PharmaSoftBD-Client-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
 
-All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/PharmaSoftBD-Pharmacy-Management-Software/releases) page.
+All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases) page.
 
 **Steps · ধাপ**
 
@@ -385,7 +457,7 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 | ড্যাশবোর্ড (বাংলা) | POS (বাংলা) |
 |---|---|
-| <img src="docs/screenshots/dashboard-bangla.png" alt="ফার্মেসি সফটওয়্যারের বাংলা ড্যাশবোর্ড"> | <img src="docs/screenshots/pos-bangla.png" alt="ফার্মেসি সফটওয়্যারের বাংলা POS"> |
+| <img src="docs/images/pharmacy-software-bangla-dashboard-dark.webp" alt="ফার্মেসি সফটওয়্যারের বাংলা ড্যাশবোর্ড"> | <img src="docs/images/pharmacy-pos-software-bangla-dark.webp" alt="ফার্মেসি সফটওয়্যারের বাংলা POS"> |
 
 ### যা যা আছে (সংক্ষেপে)
 
@@ -400,7 +472,7 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 ### ডাউনলোড ও ইনস্টল
 
-1. [**Releases**](https://github.com/DesignPortBD/PharmaSoftBD-Pharmacy-Management-Software/releases/latest) পাতা থেকে `PharmaSoftBD-Setup.exe` নামান (একটি পিসিতে পুরো সিস্টেম) অথবা `PharmaSoftBD-Client-Setup.exe` (দোকানের সার্ভারে যুক্ত অতিরিক্ত কাউন্টারের জন্য)।
+1. [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) পাতা থেকে `PharmaSoftBD-Setup.exe` নামান (একটি পিসিতে পুরো সিস্টেম) অথবা `PharmaSoftBD-Client-Setup.exe` (দোকানের সার্ভারে যুক্ত অতিরিক্ত কাউন্টারের জন্য)।
 2. চালান এবং উইজার্ড অনুসরণ করুন।
 3. Windows “Windows protected your PC” দেখালে **More info → Run anyway** চাপুন (ইনস্টলারটি এখনও কোড-সাইন করা নয়)।
 4. দোকান কোড, লাইসেন্স ও প্রথম লগইনের জন্য আমাদের WhatsApp করুন।
@@ -416,6 +488,12 @@ Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [d
 ---
 
 ## FAQ
+
+**What is pharmacy management software?** A program that runs the daily work of a pharmacy: the billing counter (POS), medicine inventory with batches and expiry, purchases from suppliers, customer and supplier dues, accounts and reports. PharmaSoftBD does all of this in one place.
+
+**Is there pharmacy management software on GitHub I can download?** Yes. The Windows installers of PharmaSoftBD are on the [Releases](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) page. It is commercial software, so the source code is private and a licence is needed to use it in a shop.
+
+**Does it include pharmacy POS and inventory together?** Yes. Every sale updates stock at once, and every purchase adds a new batch with its expiry.
 
 **Is this software for Bangladesh?** Yes. It is built for Bangladeshi pharmacies: Bangla and English, ৳ taka, bKash and bank wallets, Dhaka time, drug licence on the receipt, and a catalog of medicines sold in Bangladesh.
 
@@ -441,7 +519,7 @@ Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [d
 
 <div align="center">
 
-**PharmaSoftBD** · Pharmacy management software · Pharmacy POS · Medicine inventory · Expiry tracking · Hospital pharmacy · Bangladesh<br>
+**PharmaSoftBD** · Pharmacy management software · Pharmacy management system · Pharmacy POS · Pharmacy inventory · Medicine inventory · Expiry tracking · Drug store software · Hospital pharmacy software · Bangladesh<br>
 ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার · ওষুধের দোকানের সফটওয়্যার · ফার্মেসি POS · মেডিসিন ইনভেন্টরি · বাংলাদেশ<br><br>
 © PharmaSoftBD. All rights reserved. · Developed by Sudiptta Apu
 

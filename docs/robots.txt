@@ -1,4 +1,7 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 
-Sitemap: https://designportbd.github.io/PharmaSoftBD-Pharmacy-Management-Software/sitemap.xml
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://designportbd.github.io/Pharmacy-Management-Software-by-PharmaSoftBD/sitemap.xml
