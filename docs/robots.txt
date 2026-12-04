@@ -4,4 +4,4 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
-Sitemap: https://designportbd.github.io/SoftHubd-Pharmacy/sitemap.xml
+Sitemap: https://designportbd.github.io/Pharmacy-Management-Software-by-SoftHubd/sitemap.xml
