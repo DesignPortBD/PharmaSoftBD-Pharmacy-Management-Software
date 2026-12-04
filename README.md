@@ -425,7 +425,7 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 | 🌐 **Website and guide** | [pharmacy.softhubd.com](https://pharmacy.softhubd.com/) · [User guide](https://pharmacy.softhubd.com/guide) · [Brochure](https://pharmacy.softhubd.com/proposal.html) |
 | 🧑‍💻 **Developed by** | Sudiptta Apu · SoftHubD |
 | **Facebook** | [facebook.com/Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) |
-| **LinkedIn** | [linkedin.com/in/designportbd](https://www.linkedin.com/in/designportbd/) |
+| **LinkedIn** | [bd.linkedin.com/company/softhubd](https://bd.linkedin.com/company/softhubd) |
 | **YouTube** | [youtube.com/@softhubd](https://www.youtube.com/@softhubd/shorts) |
 
 *A live demo link will be added here soon. · লাইভ ডেমো লিংক শীঘ্রই যোগ হবে।*
@@ -485,7 +485,7 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 💬 WhatsApp / ফোন: **০১৭৫৬৪৪৩৯৬৯** · ✉ ইমেইল: **softhubd.info@gmail.com** · 🌐 [pharmacy.softhubd.com](https://pharmacy.softhubd.com/)
 
-Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [designportbd](https://www.linkedin.com/in/designportbd/) · YouTube: [@softhubd](https://www.youtube.com/@softhubd/shorts)
+Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [softhubd](https://bd.linkedin.com/company/softhubd) · YouTube: [@softhubd](https://www.youtube.com/@softhubd/shorts)
 
 ---
 
