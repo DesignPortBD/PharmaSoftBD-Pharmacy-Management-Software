@@ -1,34 +1,35 @@
 <div align="center">
 
-<img src="docs/images/pharmacy-management-software-dashboard-dark.webp" alt="PharmaSoftBD pharmacy management software dashboard" width="900">
+<img src="docs/images/pharmacy-management-software-dashboard-dark.webp" alt="SoftHubd pharmacy management software dashboard" width="900">
 
-# Pharmacy Management Software by PharmaSoftBD
+# SoftHubd Pharmacy
 
-### Pharmacy POS · Medicine Inventory · Expiry Tracking · Accounts · Hospital Pharmacy<br>ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার ও POS (বাংলাদেশ)
+### Pharmacy POS · Medicine Inventory · Expiry Tracking · Accounts · Hospital Pharmacy<br>ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার ও POS
 
 **Sell faster. Never sell an expired medicine. Know your real profit every day.**<br>
 **দ্রুত বিক্রি করুন। মেয়াদোত্তীর্ণ ওষুধ বিক্রি বন্ধ করুন। প্রতিদিনের আসল লাভ জানুন।**
 
-[**⬇ Download for Windows**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) ·
+[**⬇ Download for Windows**](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) ·
+[**🌐 Website**](https://pharmacy.softhubd.com/) ·
+[**📄 Proposal**](https://pharmacy.softhubd.com/proposal.html) ·
 [**📖 User guide (English + বাংলা)**](https://pharmacy.softhubd.com/guide) ·
-[**📄 Brochure**](https://pharmacy.softhubd.com/proposal.html) ·
 [**💬 WhatsApp**](https://wa.me/8801756443969)
 
 `English` · `বাংলা` · `Retail pharmacy` · `Hospital pharmacy` · `Works offline` · `72,498 medicines built in`
 
 </div>
 
-> **Looking for pharmacy management software on GitHub?** This is **PharmaSoftBD**, a complete **pharmacy management system**: pharmacy POS, medicine inventory, batch and expiry tracking, purchasing, customer dues, accounts, profit and loss, and reports, in one program for medicine shops, drug stores and hospital pharmacies. Download the Windows installers from [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest). It is commercial software: the installers are here, the source code is private, and a licence is needed to use it in a shop. [**WhatsApp us for the price and a live demo.**](https://wa.me/8801756443969)
+> **Looking for pharmacy management software on GitHub?** This is **SoftHubd Pharmacy**, a complete **pharmacy management system**: pharmacy POS, medicine inventory, batch and expiry tracking, purchasing, customer dues, accounts, profit and loss, and reports, in one program for medicine shops, drug stores and hospital pharmacies. Download the Windows installers from [**Releases**](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest). It is commercial software: the installers are here, the source code is private, and a licence is needed to use it in a shop. [**WhatsApp us for the price and a live demo.**](https://wa.me/8801756443969)
 
-**More from PharmaSoftBD on GitHub:**
-[Pharmacy POS Software Bangladesh](https://github.com/DesignPortBD/Pharmacy-POS-Software-Bangladesh) (billing, receipt, barcode) ·
-[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/Medicine-Inventory-Expiry-Management-Software) (stock, expiry, purchasing)
+**More from SoftHubd on GitHub:**
+[Pharmacy POS Software Bangladesh](https://github.com/DesignPortBD/SoftHubd-Pharmacy-POS) (billing, receipt, barcode) ·
+[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/SoftHubd-Pharmacy-Inventory) (stock, expiry, purchasing)
 
 ---
 
 ## Contents · সূচি
 
-1. [What is PharmaSoftBD?](#what-is-pharmasoftbd)
+1. [What is SoftHubd Pharmacy?](#what-is-softhubd-pharmacy)
 2. [Why pharmacy owners choose it](#why-pharmacy-owners-choose-it)
 3. [Dashboard](#dashboard)
 4. [POS and the 80 mm receipt](#pos-and-the-80-mm-receipt)
@@ -48,9 +49,9 @@
 
 ---
 
-## What is PharmaSoftBD?
+## What is SoftHubd Pharmacy?
 
-**PharmaSoftBD is a complete pharmacy management system (ERP + POS) built for medicine shops, drug stores and hospital pharmacies in Bangladesh.** It runs in any browser and as a Windows app, in **English and Bangla**, and keeps selling when the internet is down.
+**SoftHubd is a complete pharmacy management system (ERP + POS) for medicine shops, drug stores and hospital pharmacies. Bangladesh is one market: Bangla and English, taka, bKash, and a catalog of medicines sold there. The same software is for pharmacies in other countries.** It runs in any browser and as a Windows app, in **English and Bangla**, and keeps selling when the internet is down.
 
 One screen to sell at the counter, one to buy from suppliers, one to see stock and expiry, and one to see the real profit of the business. No spreadsheets, no paper registers, no end-of-month surprises.
 
@@ -65,7 +66,7 @@ One screen to sell at the counter, one to buy from suppliers, one to see stock a
 
 ### How to choose pharmacy management software (a checklist)
 
-A good pharmacy management system should do all of this. PharmaSoftBD does:
+A good pharmacy management system should do all of this. SoftHubd does:
 
 - [x] **POS and billing** that is quick at the counter, with returns, voids and a reprint
 - [x] **Medicine inventory** by batch, with low-stock and reorder help
@@ -258,7 +259,7 @@ Every screen fits from a small phone (320 px) to a wide desktop. Install it as a
 
 ## Screenshots: dark and light theme · ডার্ক ও লাইট থিম
 
-PharmaSoftBD has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://designportbd.github.io/Pharmacy-Management-Software-by-PharmaSoftBD/screenshots.html).
+SoftHubd has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://designportbd.github.io/SoftHubd-Pharmacy/screenshots.html).
 
 <table>
 <tr><th align="center">Dark theme · ডার্ক</th><th align="center">Light theme · লাইট</th></tr>
@@ -283,8 +284,8 @@ PharmaSoftBD has a **dark theme** and a **light theme**. Pick the one that suits
 </tr>
 <tr><td colspan="2" align="center"><sub>My products · আমার পণ্য</sub></td></tr>
 <tr>
-<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-dark.webp" alt="Searchable medicine catalog of 72,498 medicines and supplies for pharmacies in Bangladesh, dark theme"></td>
-<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-light.webp" alt="Searchable medicine catalog of 72,498 medicines and supplies for pharmacies in Bangladesh, light theme"></td>
+<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-dark.webp" alt="Searchable medicine catalog of 72,498 medicines and supplies for pharmacies, dark theme"></td>
+<td width="50%"><img src="docs/images/medicine-catalog-72498-medicines-light.webp" alt="Searchable medicine catalog of 72,498 medicines and supplies for pharmacies, light theme"></td>
 </tr>
 <tr><td colspan="2" align="center"><sub>Medicine catalog · ওষুধের তালিকা</sub></td></tr>
 <tr>
@@ -306,7 +307,7 @@ PharmaSoftBD has a **dark theme** and a **light theme**. Pick the one that suits
 The whole product at a glance. Every item below is a page you can open from the left menu.
 
 ```text
-PharmaSoftBD
+SoftHubd
 │
 ├── Dashboard ...................... today's sales, profit, dues, low stock, expiry alerts, sales trend, top sellers, total balance
 │
@@ -396,22 +397,22 @@ PharmaSoftBD
 
 | Edition | File | Size | Use it when |
 |---|---|---|---|
-| **Full** | [`PharmaSoftBD-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
-| **Client** | [`PharmaSoftBD-Client-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
-| **Android** | [`PharmaSoftBD.apk`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest/download/PharmaSoftBD.apk) | ~1 MB | Phones and tablets: the full app, full screen, same as the website (open the file and allow install from this source) |
+| **Full** | [`SoftHubd-Setup.exe`](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest/download/SoftHubd-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
+| **Client** | [`SoftHubd-Client-Setup.exe`](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest/download/SoftHubd-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
+| **Android** | [`SoftHubd.apk`](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest/download/SoftHubd.apk) | ~1 MB | Phones and tablets: the full app, full screen, same as the website (open the file and allow install from this source) |
 
-All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases) page.
+All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases) page.
 
 **Steps · ধাপ**
 
 1. Download the installer and run it. · ইনস্টলার নামিয়ে চালান।
 2. Follow the wizard. · উইজার্ড অনুসরণ করুন।
-3. Open **PharmaSoftBD** from the desktop icon. · ডেস্কটপ আইকন থেকে খুলুন।
+3. Open **SoftHubd** from the desktop icon. · ডেস্কটপ আইকন থেকে খুলুন।
 4. Ask us for your **shop code, licence and first login**. · দোকান কোড, লাইসেন্স ও প্রথম লগইন আমাদের কাছে চান।
 
 > **Windows SmartScreen:** the installer is not yet code-signed, so Windows may show *“Windows protected your PC”*. Click **More info → Run anyway**. You can compare the file's SHA-256 with the one on the Releases page first.
 
-> **Licence:** PharmaSoftBD is commercial software. Downloading the installer lets you look at it. To use it in your shop you need a licence. Packages are priced by the size of your pharmacy (staff, branches, devices). **Message us on WhatsApp for the price and a live demo.**
+> **Licence:** SoftHubd is commercial software. Downloading the installer lets you look at it. To use it in your shop you need a licence. Packages are priced by the size of your pharmacy (staff, branches, devices). **Message us on WhatsApp for the price and a live demo.**
 
 ---
 
@@ -433,9 +434,9 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 ## বাংলায় বিস্তারিত
 
-### PharmaSoftBD কী?
+### SoftHubd Pharmacy কী?
 
-**PharmaSoftBD হলো বাংলাদেশের ওষুধের দোকান, ড্রাগ স্টোর ও হাসপাতাল ফার্মেসির জন্য বানানো সম্পূর্ণ ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার (ERP + POS)।** যেকোনো ব্রাউজারে এবং Windows অ্যাপ হিসেবে চলে, **বাংলা ও ইংরেজি** দুই ভাষায়, আর ইন্টারনেট না থাকলেও বিক্রি চলে।
+**SoftHubd Pharmacy হলো ওষুধের দোকান, ড্রাগ স্টোর ও হাসপাতাল ফার্মেসির সম্পূর্ণ ম্যানেজমেন্ট সফটওয়্যার (ERP + POS)।** বাংলাদেশ এর একটি বাজার। অন্য দেশের ফার্মেসিতেও একই সফটওয়্যার চলে। যেকোনো ব্রাউজারে এবং Windows অ্যাপ হিসেবে চলে, **বাংলা ও ইংরেজি** দুই ভাষায়, আর ইন্টারনেট না থাকলেও বিক্রি চলে।
 
 কাউন্টারে বিক্রি, কোম্পানি থেকে কেনা, স্টক ও মেয়াদ দেখা, আর ব্যবসার আসল লাভ জানা, সবকিছু এক সফটওয়্যারে। খাতা, স্প্রেডশিট বা মাস শেষের ধাঁধা আর নয়।
 
@@ -473,12 +474,12 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 ### ডাউনলোড ও ইনস্টল
 
-1. [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) পাতা থেকে `PharmaSoftBD-Setup.exe` নামান (একটি পিসিতে পুরো সিস্টেম) অথবা `PharmaSoftBD-Client-Setup.exe` (দোকানের সার্ভারে যুক্ত অতিরিক্ত কাউন্টারের জন্য)।
+1. [**Releases**](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) পাতা থেকে `SoftHubd-Setup.exe` নামান (একটি পিসিতে পুরো সিস্টেম) অথবা `SoftHubd-Client-Setup.exe` (দোকানের সার্ভারে যুক্ত অতিরিক্ত কাউন্টারের জন্য)।
 2. চালান এবং উইজার্ড অনুসরণ করুন।
 3. Windows “Windows protected your PC” দেখালে **More info → Run anyway** চাপুন (ইনস্টলারটি এখনও কোড-সাইন করা নয়)।
 4. দোকান কোড, লাইসেন্স ও প্রথম লগইনের জন্য আমাদের WhatsApp করুন।
 
-> PharmaSoftBD একটি বাণিজ্যিক সফটওয়্যার। ইনস্টলার নামিয়ে দেখা যায়, তবে দোকানে ব্যবহারের জন্য লাইসেন্স লাগে। দোকানের আকার (কর্মচারী, ব্রাঞ্চ, ডিভাইস) অনুযায়ী প্যাকেজ ও মূল্য ঠিক হয়। **মূল্য জানতে ও ডেমো দেখতে WhatsApp করুন: [০১৭৫৬-৪৪৩৯৬৯](https://wa.me/8801756443969)**।
+> SoftHubd একটি বাণিজ্যিক সফটওয়্যার। ইনস্টলার নামিয়ে দেখা যায়, তবে দোকানে ব্যবহারের জন্য লাইসেন্স লাগে। দোকানের আকার (কর্মচারী, ব্রাঞ্চ, ডিভাইস) অনুযায়ী প্যাকেজ ও মূল্য ঠিক হয়। **মূল্য জানতে ও ডেমো দেখতে WhatsApp করুন: [০১৭৫৬-৪৪৩৯৬৯](https://wa.me/8801756443969)**।
 
 ### যোগাযোগ
 
@@ -490,13 +491,13 @@ Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [d
 
 ## FAQ
 
-**What is pharmacy management software?** A program that runs the daily work of a pharmacy: the billing counter (POS), medicine inventory with batches and expiry, purchases from suppliers, customer and supplier dues, accounts and reports. PharmaSoftBD does all of this in one place.
+**What is pharmacy management software?** A program that runs the daily work of a pharmacy: the billing counter (POS), medicine inventory with batches and expiry, purchases from suppliers, customer and supplier dues, accounts and reports. SoftHubd does all of this in one place.
 
-**Is there pharmacy management software on GitHub I can download?** Yes. The Windows installers of PharmaSoftBD are on the [Releases](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-PharmaSoftBD/releases/latest) page. It is commercial software, so the source code is private and a licence is needed to use it in a shop.
+**Is there pharmacy management software on GitHub I can download?** Yes. The Windows installers of SoftHubd are on the [Releases](https://github.com/DesignPortBD/SoftHubd-Pharmacy/releases/latest) page. It is commercial software, so the source code is private and a licence is needed to use it in a shop.
 
 **Does it include pharmacy POS and inventory together?** Yes. Every sale updates stock at once, and every purchase adds a new batch with its expiry.
 
-**Is this software for Bangladesh?** Yes. It is built for Bangladeshi pharmacies: Bangla and English, ৳ taka, bKash and bank wallets, Dhaka time, drug licence on the receipt, and a catalog of medicines sold in Bangladesh.
+**Does it work in Bangladesh?** Yes. Bangladesh is one market: Bangla and English, ৳ taka, bKash and bank wallets, Dhaka time, a drug licence line on the receipt, and a catalog of medicines sold in Bangladesh. Pharmacies in other countries use the same software.
 
 **Does it work without internet?** Yes. You can keep selling and buying. Everything is saved on the device and syncs when the connection returns.
 
@@ -520,8 +521,8 @@ Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [d
 
 <div align="center">
 
-**PharmaSoftBD** · Pharmacy management software · Pharmacy management system · Pharmacy POS · Pharmacy inventory · Medicine inventory · Expiry tracking · Drug store software · Hospital pharmacy software · Bangladesh<br>
+**SoftHubd** · Pharmacy management software · Pharmacy management system · Pharmacy POS · Pharmacy inventory · Medicine inventory · Expiry tracking · Drug store software · Hospital pharmacy software · Bangladesh<br>
 ফার্মেসি ম্যানেজমেন্ট সফটওয়্যার · ওষুধের দোকানের সফটওয়্যার · ফার্মেসি POS · মেডিসিন ইনভেন্টরি · বাংলাদেশ<br><br>
-© PharmaSoftBD. All rights reserved. · Developed by Sudiptta Apu
+© SoftHubd. All rights reserved. · Developed by Sudiptta Apu
 
 </div>
