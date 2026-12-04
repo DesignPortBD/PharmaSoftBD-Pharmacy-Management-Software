@@ -9,7 +9,7 @@
 **Sell faster. Never sell an expired medicine. Know your real profit every day.**<br>
 **দ্রুত বিক্রি করুন। মেয়াদোত্তীর্ণ ওষুধ বিক্রি বন্ধ করুন। প্রতিদিনের আসল লাভ জানুন।**
 
-[**⬇ Download for Windows**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest) ·
+[**⬇ Download for Windows**](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest) ·
 [**🌐 Website**](https://pharmacy.softhubd.com/) ·
 [**📄 Proposal**](https://pharmacy.softhubd.com/proposal.html) ·
 [**📖 User guide (English + বাংলা)**](https://pharmacy.softhubd.com/guide) ·
@@ -19,11 +19,11 @@
 
 </div>
 
-> **Looking for pharmacy management software on GitHub?** This is **SoftHubd Pharmacy**, a complete **pharmacy management system**: pharmacy POS, medicine inventory, batch and expiry tracking, purchasing, customer dues, accounts, profit and loss, and reports, in one program for medicine shops, drug stores and hospital pharmacies. Download the Windows installers from [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest). It is commercial software: the installers are here, the source code is private, and a licence is needed to use it in a shop. [**WhatsApp us for the price and a live demo.**](https://wa.me/8801756443969)
+> **Looking for pharmacy management software on GitHub?** This is **SoftHubd Pharmacy**, a complete **pharmacy management system**: pharmacy POS, medicine inventory, batch and expiry tracking, purchasing, customer dues, accounts, profit and loss, and reports, in one program for medicine shops, drug stores and hospital pharmacies. Download the Windows installers from [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest). It is commercial software: the installers are here, the source code is private, and a licence is needed to use it in a shop. [**WhatsApp us for the price and a live demo.**](https://wa.me/8801756443969)
 
 **More from SoftHubd on GitHub:**
-[Pharmacy POS Software](https://github.com/DesignPortBD/Pharmacy-POS-Software-by-SoftHubd) (billing, receipt, barcode) ·
-[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/Medicine-Inventory-Expiry-Management-Software-by-SoftHubd) (stock, expiry, purchasing)
+[Pharmacy POS Software](https://github.com/DesignPortBD/Pharmacy-POS-Software-By-Pharmacy.SoftHubd.com) (billing, receipt, barcode) ·
+[Medicine Inventory and Expiry Management Software](https://github.com/DesignPortBD/Medicine-Inventory-Expiry-Management-Software-By-Pharmacy.SoftHubd.com) (stock, expiry, purchasing)
 
 ---
 
@@ -259,7 +259,7 @@ Every screen fits from a small phone (320 px) to a wide desktop. Install it as a
 
 ## Screenshots: dark and light theme · ডার্ক ও লাইট থিম
 
-SoftHubd has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://designportbd.github.io/Pharmacy-Management-Software-by-SoftHubd/screenshots.html).
+SoftHubd has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://designportbd.github.io/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/screenshots.html).
 
 <table>
 <tr><th align="center">Dark theme · ডার্ক</th><th align="center">Light theme · লাইট</th></tr>
@@ -397,11 +397,11 @@ SoftHubd
 
 | Edition | File | Size | Use it when |
 |---|---|---|---|
-| **Full** | [`SoftHubd-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest/download/SoftHubd-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
-| **Client** | [`SoftHubd-Client-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest/download/SoftHubd-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
-| **Android** | [`SoftHubd.apk`](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest/download/SoftHubd.apk) | ~1 MB | Phones and tablets: the full app, full screen, same as the website (open the file and allow install from this source) |
+| **Full** | [`SoftHubd-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest/download/SoftHubd-Setup.exe) | ~46 MB | One shop PC that runs the whole system, or the main PC of a shop |
+| **Client** | [`SoftHubd-Client-Setup.exe`](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest/download/SoftHubd-Client-Setup.exe) | ~2 MB | Extra counters that connect to your shop's server |
+| **Android** | [`SoftHubd.apk`](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest/download/SoftHubd.apk) | ~1 MB | Phones and tablets: the full app, full screen, same as the website (open the file and allow install from this source) |
 
-All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases) page.
+All versions and their SHA-256 checksums are on the [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases) page.
 
 **Steps · ধাপ**
 
@@ -474,7 +474,7 @@ All versions and their SHA-256 checksums are on the [**Releases**](https://githu
 
 ### ডাউনলোড ও ইনস্টল
 
-1. [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest) পাতা থেকে `SoftHubd-Setup.exe` নামান (একটি পিসিতে পুরো সিস্টেম) অথবা `SoftHubd-Client-Setup.exe` (দোকানের সার্ভারে যুক্ত অতিরিক্ত কাউন্টারের জন্য)।
+1. [**Releases**](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest) পাতা থেকে `SoftHubd-Setup.exe` নামান (একটি পিসিতে পুরো সিস্টেম) অথবা `SoftHubd-Client-Setup.exe` (দোকানের সার্ভারে যুক্ত অতিরিক্ত কাউন্টারের জন্য)।
 2. চালান এবং উইজার্ড অনুসরণ করুন।
 3. Windows “Windows protected your PC” দেখালে **More info → Run anyway** চাপুন (ইনস্টলারটি এখনও কোড-সাইন করা নয়)।
 4. দোকান কোড, লাইসেন্স ও প্রথম লগইনের জন্য আমাদের WhatsApp করুন।
@@ -493,7 +493,7 @@ Facebook: [Apu.Sudiptta](https://www.facebook.com/Apu.Sudiptta/) · LinkedIn: [d
 
 **What is pharmacy management software?** A program that runs the daily work of a pharmacy: the billing counter (POS), medicine inventory with batches and expiry, purchases from suppliers, customer and supplier dues, accounts and reports. SoftHubd does all of this in one place.
 
-**Is there pharmacy management software on GitHub I can download?** Yes. The Windows installers of SoftHubd are on the [Releases](https://github.com/DesignPortBD/Pharmacy-Management-Software-by-SoftHubd/releases/latest) page. It is commercial software, so the source code is private and a licence is needed to use it in a shop.
+**Is there pharmacy management software on GitHub I can download?** Yes. The Windows installers of SoftHubd are on the [Releases](https://github.com/DesignPortBD/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/releases/latest) page. It is commercial software, so the source code is private and a licence is needed to use it in a shop.
 
 **Does it include pharmacy POS and inventory together?** Yes. Every sale updates stock at once, and every purchase adds a new batch with its expiry.
 
