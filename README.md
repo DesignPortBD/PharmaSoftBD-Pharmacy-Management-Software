@@ -259,7 +259,7 @@ Every screen fits from a small phone (320 px) to a wide desktop. Install it as a
 
 ## Screenshots: dark and light theme · ডার্ক ও লাইট থিম
 
-SoftHubd has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://designportbd.github.io/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/screenshots.html).
+SoftHubd has a **dark theme** and a **light theme**. Pick the one that suits your shop. Every picture below uses demo data. See [all screenshots with captions](https://pharmacy-management-software.softhubd.com/screenshots.html).
 
 <table>
 <tr><th align="center">Dark theme · ডার্ক</th><th align="center">Light theme · লাইট</th></tr>

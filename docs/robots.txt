@@ -4,4 +4,4 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
-Sitemap: https://designportbd.github.io/Pharmacy-Management-Software-By-Pharmacy.SoftHubd.com/sitemap.xml
+Sitemap: https://pharmacy-management-software.softhubd.com/sitemap.xml
